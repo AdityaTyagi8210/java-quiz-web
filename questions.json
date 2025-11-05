@@ -1,0 +1,72 @@
+[
+  {
+    "id":1,
+    "question":"Which of these is the correct signature for the main method in Java?",
+    "options":["public void main(String args)","public static void main(String[] args)","static public void main(String args[])","private static void main(String[] args)"],
+    "answer":1,
+    "explanation":"The entry point must be public static void main(String[] args). Order of modifiers can vary but signature must match exactly including String[] args parameter type."
+  },
+  {
+    "id":2,
+    "question":"Which collection preserves insertion order and allows duplicate elements?",
+    "options":["HashSet","TreeSet","ArrayList","HashMap"],
+    "answer":2,
+    "explanation":"ArrayList preserves insertion order and allows duplicates. Sets generally do not allow duplicates."
+  },
+  {
+    "id":3,
+    "question":"What is the output of:\nString s = null; System.out.println(String.valueOf(s));",
+    "options":["null (no output)","throws NullPointerException","\"null\" (the 4-letter string)","prints nothing"],
+    "answer":2,
+    "explanation":"String.valueOf(null) returns the string \"null\"; it does not throw NPE."
+  },
+  {
+    "id":4,
+    "question":"Which keyword is used to prevent a method from being overridden?",
+    "options":["static","final","sealed","transient"],
+    "answer":1,
+    "explanation":"The final keyword prevents overriding. static methods are hidden, not overridden."
+  },
+  {
+    "id":5,
+    "question":"Which of the following is true about interfaces in Java (since Java 8)?",
+    "options":["They can have instance fields","They can have default and static methods","They can be instantiated directly","They cannot declare methods with bodies"],
+    "answer":1,
+    "explanation":"Since Java 8, interfaces can have default and static methods with implementations. They still cannot have instance fields."
+  },
+  {
+    "id":6,
+    "question":"What does the 'volatile' keyword guarantee?",
+    "options":["Atomicity of compound operations","Visibility of changes to variables across threads","That variable is immutable","It makes method synchronized"],
+    "answer":1,
+    "explanation":"volatile ensures visibility — reads/writes go to main memory so other threads see the latest value. It doesn't provide atomicity for compound operations."
+  },
+  {
+    "id":7,
+    "question":"Which exception is thrown for accessing an array out of bounds?",
+    "options":["IndexOutOfBoundsException","ArrayIndexOutOfBoundsException","NullPointerException","IllegalArgumentException"],
+    "answer":1,
+    "explanation":"ArrayIndexOutOfBoundsException is thrown for invalid array indexes (it is a subtype of IndexOutOfBoundsException)."
+  },
+  {
+    "id":8,
+    "question":"Given: Integer a = 128; Integer b = 128; what is (a == b)?",
+    "options":["true","false","compilation error","depends on JVM"],
+    "answer":1,
+    "explanation":"Integer caching is typically for -128..127; 128 is outside cache so '==' compares references and will be false."
+  },
+  {
+    "id":9,
+    "question":"What is type erasure in Java generics?",
+    "options":["Removal of generic types at compile time so JVM sees raw types","Compilation failure for generics","A runtime feature that keeps generic types","A way to enforce generics at runtime"],
+    "answer":0,
+    "explanation":"Type erasure removes generic type information at compile time; generics are enforced at compile time, not at runtime."
+  },
+  {
+    "id":10,
+    "question":"Which JVM component converts bytecode into native machine code at runtime?",
+    "options":["ClassLoader","Interpreter","Just-In-Time (JIT) compiler","Garbage Collector"],
+    "answer":2,
+    "explanation":"The JIT compiler compiles bytecode into native code at runtime for performance. The interpreter may also execute bytecode but JIT does the native compilation."
+  }
+]
